@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DecodeLabs — Project 1: A responsive frontend interface built with semantic HTML5, CSS Grid, Flexbox and vanilla JavaScript." />
+  <title>DecodeLabs · Build the Future</title>
+
+  <!-- Fonts: Montserrat (headlines) + Open Sans (body) as per the brief -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for keyboard / screen-reader accessibility (WCAG) -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===================== HEADER + NAV ===================== -->
+  <header class="site-header" id="top">
+    <div class="container nav-wrapper">
+      <a class="brand" href="#top" aria-label="DecodeLabs home">
+        <span class="brand__mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand__text">DecodeLabs</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#roadmap">Roadmap</a></li>
+          <li><a href="#stack">Stack</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a class="btn btn--small" href="#contact">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="main">
+
+    <!-- ---------- HERO ---------- -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">DecodeLabs Internship · Project 1</p>
+          <h1 id="hero-title" class="hero__title">Build the Future</h1>
+          <p class="hero__subtitle">
+            A responsive frontend interface, crafted with semantic HTML,
+            CSS Grid &amp; Flexbox — adaptable to every screen, from phone to desktop.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#features">Explore the Build</a>
+            <a class="btn btn--ghost" href="#roadmap">View Roadmap</a>
+          </div>
+        </div>
+
+        <div class="hero__art" aria-hidden="true">
+          <div class="device device--phone">
+            <span class="device__notch"></span>
+            <div class="device__screen">
+              <span class="bar bar--lg"></span>
+              <span class="bar bar--md"></span>
+              <span class="bar"></span>
+              <div class="device__grid">
+                <span></span><span></span>
+                <span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- CONTENT GRID (FEATURES) ---------- -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 id="features-title" class="section__title">The Content Grid</h2>
+          <p class="section__lead">Filter the building blocks of a responsive interface.</p>
+        </header>
+
+        <!-- Filter buttons powered by JavaScript -->
+        <div class="filters" role="group" aria-label="Filter cards by category">
+          <button class="filter is-active" data-filter="all">All</button>
+          <button class="filter" data-filter="structure">Structure</button>
+          <button class="filter" data-filter="style">Style</button>
+          <button class="filter" data-filter="logic">Logic</button>
+        </div>
+
+        <div class="card-grid" id="cardGrid">
+          <article class="card" data-category="structure">
+            <span class="card__tag">Structure</span>
+            <h3 class="card__title">Semantic HTML5</h3>
+            <p>Landmarks like header, nav, main and footer give meaning, accessibility and SEO.</p>
+          </article>
+
+          <article class="card" data-category="style">
+            <span class="card__tag">Style</span>
+            <h3 class="card__title">CSS Grid Layout</h3>
+            <p>A strict 2D floor-plan for the whole page — the macro layout of the interface.</p>
+          </article>
+
+          <article class="card" data-category="style">
+            <span class="card__tag">Style</span>
+            <h3 class="card__title">Flexbox Components</h3>
+            <p>One-dimensional alignment for micro-components like navbars, cards and button rows.</p>
+          </article>
+
+          <article class="card" data-category="logic">
+            <span class="card__tag">Logic</span>
+            <h3 class="card__title">Vanilla JavaScript</h3>
+            <p>Basic state management and interactivity — no frameworks, just the fundamentals.</p>
+          </article>
+
+          <article class="card" data-category="style">
+            <span class="card__tag">Style</span>
+            <h3 class="card__title">Fluid Typography</h3>
+            <p>The clamp() function scales text smoothly between mobile and desktop breakpoints.</p>
+          </article>
+
+          <article class="card" data-category="structure">
+            <span class="card__tag">Structure</span>
+            <h3 class="card__title">Mobile-First</h3>
+            <p>Start with a single column, then expand with min-width media queries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- LAYOUT DEMO (GRID: sidebar + article) ---------- -->
+    <section class="section section--alt" id="stack" aria-labelledby="stack-title">
+      <div class="container layout-demo">
+        <aside class="sidebar" aria-labelledby="stack-title">
+          <h2 id="stack-title" class="section__title">The Toolkit</h2>
+          <ul class="stack-list">
+            <li><strong>HTML5</strong><span>The infrastructure</span></li>
+            <li><strong>CSS3</strong><span>The skin</span></li>
+            <li><strong>JavaScript</strong><span>The logic</span></li>
+          </ul>
+          <div class="counter">
+            <p class="counter__label">Components rendered</p>
+            <p class="counter__value" id="counter">0</p>
+            <button class="btn btn--small" id="addComponent">+ Add component</button>
+          </div>
+        </aside>
+
+        <article class="article">
+          <h3>Mobile-First Strategy</h3>
+          <p>
+            We design for the smallest screen first, then progressively enhance.
+            This guarantees the core experience works everywhere before we add complexity.
+          </p>
+          <ol class="steps">
+            <li><strong>Single column</strong> — the baseline mobile layout.</li>
+            <li><strong>Tablet · 768px</strong> — content reflows into two columns.</li>
+            <li><strong>Desktop · 1024px</strong> — full sidebar + content grid appears.</li>
+          </ol>
+          <p class="note">Resize this window to watch the layout adapt in real time.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ---------- ROADMAP ---------- -->
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <header class="section__head">
+          <h2 id="roadmap-title" class="section__title">The Execution Roadmap</h2>
+          <p class="section__lead">Six steps from discovery to a polished, audited build.</p>
+        </header>
+
+        <ol class="roadmap">
+          <li class="roadmap__step"><span class="roadmap__num">1</span><h3>Discovery</h3><p>Define "How might we".</p></li>
+          <li class="roadmap__step"><span class="roadmap__num">2</span><h3>Wireframe</h3><p>Grayscale, mobile-first.</p></li>
+          <li class="roadmap__step"><span class="roadmap__num">3</span><h3>Semantics</h3><p>HTML landmarks.</p></li>
+          <li class="roadmap__step"><span class="roadmap__num">4</span><h3>Style</h3><p>CSS Grid / Flex &amp; palette.</p></li>
+          <li class="roadmap__step"><span class="roadmap__num">5</span><h3>Logic</h3><p>State &amp; interactivity.</p></li>
+          <li class="roadmap__step"><span class="roadmap__num">6</span><h3>Audit</h3><p>Performance &amp; accessibility.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ---------- CONTACT FORM ---------- -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container contact">
+        <div class="contact__intro">
+          <h2 id="contact-title" class="section__title">Get Started</h2>
+          <p>Drop your details and we'll unlock the next project for you.</p>
+        </div>
+
+        <!-- Note: not a real <form> submit — JS validates and shows feedback -->
+        <div class="contact__form">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your name" />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="you@example.com" />
+          </div>
+          <button class="btn" id="submitBtn">Send</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <div>
+        <p class="brand brand--footer"><span class="brand__mark" aria-hidden="true">&lt;/&gt;</span> DecodeLabs</p>
+        <p class="footer__tag">Building responsive interfaces, one breakpoint at a time.</p>
+      </div>
+      <ul class="footer__contact">
+        <li>📞 +91 89330 06408</li>
+        <li>✉ decodelabs.tech@gmail.com</li>
+        <li>🌎 www.decodelabs.tech</li>
+        <li>📍 Greater Lucknow, India</li>
+      </ul>
+    </div>
+    <p class="footer__copy">© 2026 DecodeLabs · Project 1 · Powered by DecodeLabs</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
